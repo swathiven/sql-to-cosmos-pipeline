@@ -1,0 +1,9 @@
+{
+	"name": "project-rf",
+	"location": "australiaeast",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7b3b19ab-7a1a-4fe9-be59-3415b3285c9a",
+		"tenantId": "637e6c1d-10ab-4258-92b1-9783d1406909"
+	}
+}
